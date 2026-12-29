@@ -2,6 +2,12 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<script>
+// GitHub Pagesの「Enforce HTTPS」が使えないため、ページ側でhttpsへ移動する
+if (location.protocol === 'http:' && location.hostname === 'atinfinity.github.io') {
+  location.replace('https:' + location.href.slice('http:'.length));
+}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dandelion (atinfinity)</title>
 <meta name="description" content="dandelion（atinfinity）の個人ページ。ROS 2、OpenCV、Jetsonなどに関する登壇資料、技術記事、OSS活動のまとめ。">
