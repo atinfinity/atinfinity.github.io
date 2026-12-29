@@ -59,6 +59,7 @@ time { color: var(--muted); font-variant-numeric: tabular-nums; }
 
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 1.75rem 1.5rem; }
 .cards + .cards { margin-top: 1.75rem; }
+@media (min-width: 48rem) { .cards.wide { grid-template-columns: 1fr 1fr; } }
 .thumb { display: block; margin-bottom: .5rem; }
 .thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 4px; }
 .cards time { font-size: .875rem; }
