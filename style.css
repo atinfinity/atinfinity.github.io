@@ -64,9 +64,8 @@ time { color: var(--muted); font-variant-numeric: tabular-nums; }
 .cards time { font-size: .875rem; }
 .name { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem .6rem; font-weight: 600; }
 .desc { color: var(--muted); }
-.books { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1rem; }
-.books li { width: 11rem; }
-.cover img { display: block; width: auto; height: 13rem; margin-bottom: .5rem; border: 1px solid var(--line); }
+.books { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.75rem, 1fr)); gap: 1.5rem; margin-bottom: 1rem; }
+.cover img { display: block; width: auto; height: 12rem; margin-bottom: .5rem; border: 1px solid var(--line); }
 
 .plain li { padding: .25rem 0; }
 
