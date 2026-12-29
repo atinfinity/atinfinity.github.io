@@ -41,10 +41,14 @@ h2 { font-size: 1.25rem; line-height: 1.4; }
 h3 { font-size: 1rem; margin: 2rem 0 .5rem; }
 
 header { display: flex; gap: 1.5rem; align-items: flex-start; padding-bottom: 2.5rem; }
-header img { width: 96px; height: 96px; border-radius: 50%; flex: none; }
+header > img { width: 96px; height: 96px; border-radius: 50%; flex: none; }
 header p { margin-top: .5rem; }
-.links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-top: .75rem; }
+.badges { display: flex; flex-wrap: wrap; gap: .4rem; }
+.badges li { display: flex; }
+.badges a { display: flex; }
+header .badges { margin-top: .75rem; }
 
+section > h2 { margin-bottom: .75rem; }
 section { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; }
 .note { color: var(--muted); font-size: .875rem; }
 .more { margin-top: 1.25rem; }
@@ -53,19 +57,25 @@ section { border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; }
 .dated li { display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; padding: .4rem 0; }
 time { color: var(--muted); font-variant-numeric: tabular-nums; }
 
-.projects div { padding: .4rem 0; }
-.projects dt { font-weight: 600; }
-.projects dd { color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 1.75rem 1.5rem; }
+.cards + .cards { margin-top: 1.75rem; }
+.thumb { display: block; margin-bottom: .5rem; }
+.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 4px; }
+.cards time { font-size: .875rem; }
+.name { display: flex; flex-wrap: wrap; align-items: center; gap: .15rem .6rem; font-weight: 600; }
+.desc { color: var(--muted); }
+.books { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1rem; }
+.books li { width: 11rem; }
+.cover img { display: block; width: auto; height: 13rem; margin-bottom: .5rem; border: 1px solid var(--line); }
 
 .plain li { padding: .25rem 0; }
 
 @media (min-width: 48rem) {
   section { display: grid; grid-template-columns: 11rem 1fr; column-gap: 2rem; }
-  section > h2 { grid-row: 1 / span 20; }
+  section > h2 { grid-row: 1 / span 20; margin-bottom: 0; }
   section > :not(h2) { grid-column: 2; }
   section > h2 + h3 { margin-top: 0; }
   section > h2 + .dated { margin-top: -.4rem; }
-  .projects div { display: grid; grid-template-columns: 14rem 1fr; gap: 1rem; }
 }
 
 @media (max-width: 30rem) {
